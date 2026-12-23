@@ -1,0 +1,10 @@
+{
+ "scope":"Local Indian Pine 64-band image. Exploratory extension designed after publication of the earlier benchmark. New validation timings were not available at design.",
+ "seed":20261215, "blocks":20, "calibration_layouts":[0,4,8], "validation_layouts":[1,2,3,5,6,7], "validation_depths":[0,2,4],
+ "baseline":"c4_d2", "operation_order":["overview","region","plane","scroll","spectra","sam","pca"],
+ "workloads":{"occasional PCA":[25,20,5,15,28,6,1],"frequent PCA":[20,15,5,10,18,7,25]},
+ "storage_limit_logical_multiple":1.5,"memory_limit_MiB":512,
+ "pca_model":"Unweighted nonnegative least squares on layout medians: intercept and full-resolution chunk count. Fixed image shape. Fit on depth zero calibration stores only.",
+ "selection":"Use frozen preparation and non-PCA models. Both methods use actual counts for six original operations. Original omits PCA from ranking. Use the original estimated resource limits and a PCA RSS floor equal to maximum calibration peak. Compare both on identical measured workloads.",
+ "evaluation":"Preparation once plus count-weighted operation medians. Original paired timings for non-PCA; new randomized immediately warmed PCA timings at every validation depth and fixed baseline. Eligibility uses recorded bytes and maximum across original process peak and three new fresh-process PCA peaks. Charge original calibration and fitting, per-choice estimation, plus new calibration construction, measurements and fit to PCA-aware choice. No amortization."
+}

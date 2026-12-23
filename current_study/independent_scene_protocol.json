@@ -1,0 +1,26 @@
+{
+  "source_file": "19920612_AVIRIS_IndianPine_Site3.tif",
+  "source_url": "https://purr.purdue.edu/publications/1947/serve/1/20540?el=3&download=1",
+  "doi": "10.4231/R7RX991C",
+  "version": "1",
+  "license": "CC0 1.0 Universal, repository record",
+  "acquisition": "June 12 1992, AVIRIS Indian Pine Test Site 3, Purdue Agronomy farm area",
+  "source_sha256": "d995a8ace3b9258269e0e6fe780e2bd39fadc1a49192fd67c3ddee0b77e373e5",
+  "source_shape": [
+    220,
+    145,
+    145
+  ],
+  "source_dtype": "uint16",
+  "preprocessing": "Take original channels 0:64, retain all 145x145 pixels, promote uint16 to float64 exactly; no normalization or spatial interpolation",
+  "benchmark_sha256": "3a499272baa539bcf0d4b0e5a8fa436eee763ecbac54c929ffbe2d57682b6657",
+  "shape": [
+    64,
+    145,
+    145
+  ],
+  "calibration_use": false,
+  "selection_fields": "Same requests as pilot; Python slice clipping at image edges; recorded output hashes required",
+  "candidates": "All 27 unchanged configurations; recommendation evaluated on the 21 previously declared held-out configurations",
+  "timing_blocks": 20
+}

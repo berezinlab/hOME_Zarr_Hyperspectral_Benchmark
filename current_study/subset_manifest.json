@@ -1,0 +1,82 @@
+[
+  {
+    "dataset": "Beef",
+    "shape": [
+      64,
+      128,
+      256
+    ],
+    "axis_order": "CYX",
+    "dtype": "float64",
+    "logical_bytes": 16777216,
+    "npy_file_sha256": "a88aa9ac85e602ee175703afc56377f90a1a098fbe47fc2e6fec1e5fc1ede379",
+    "contiguous_values_sha256": "43ddb2798265a368180cb04269da98083e41da99959c8180dccb11a30cc6f132",
+    "bands": "original indices 0:64",
+    "spatial_selection": "origin Y0:128 X0:256",
+    "image_pixels_distributed": false
+  },
+  {
+    "dataset": "Beef_reshape",
+    "shape": [
+      64,
+      64,
+      512
+    ],
+    "axis_order": "CYX",
+    "dtype": "float64",
+    "logical_bytes": 16777216,
+    "npy_file_sha256": "e4ea36287e0a4fb42f857979b2ed3c8250a68583c206a613e3e3edad86d90c22",
+    "contiguous_values_sha256": "43ddb2798265a368180cb04269da98083e41da99959c8180dccb11a30cc6f132",
+    "bands": "original indices 0:64",
+    "spatial_selection": "C-order reshape of Beef origin subset",
+    "image_pixels_distributed": false
+  },
+  {
+    "dataset": "Canola",
+    "shape": [
+      64,
+      128,
+      256
+    ],
+    "axis_order": "CYX",
+    "dtype": "float64",
+    "logical_bytes": 16777216,
+    "npy_file_sha256": "6e2eb6b3f99d3daaeeed793621aa4287941e4258e430fbe613af6c946ba062e8",
+    "contiguous_values_sha256": "8fc504c77f6cea2ee8e9cde959960d44e57130c9d99dc498ea5735982ef599f3",
+    "bands": "original indices 0:64",
+    "spatial_selection": "origin Y0:128 X0:256",
+    "image_pixels_distributed": false
+  },
+  {
+    "dataset": "Geo",
+    "shape": [
+      64,
+      128,
+      256
+    ],
+    "axis_order": "CYX",
+    "dtype": "float64",
+    "logical_bytes": 16777216,
+    "npy_file_sha256": "400b6ee3c0664a5b1384f971667bd7bb767e2eeeb3123737f02dacd143d6d481",
+    "contiguous_values_sha256": "7c5ed0c2747dcb423b4af0039735ba7f27af70bdee2de5a4847af12ca6e53654",
+    "bands": "original indices 0:64",
+    "spatial_selection": "origin Y0:128 X0:256",
+    "image_pixels_distributed": false
+  },
+  {
+    "dataset": "IndianPine",
+    "shape": [
+      64,
+      145,
+      145
+    ],
+    "axis_order": "CYX",
+    "dtype": "float64",
+    "logical_bytes": 10764800,
+    "npy_file_sha256": "1457efee34ee151e374cecb1a745d7f525e9caba58b6cbaf38479a8aef477953",
+    "contiguous_values_sha256": "3a499272baa539bcf0d4b0e5a8fa436eee763ecbac54c929ffbe2d57682b6657",
+    "bands": "original indices 0:64",
+    "spatial_selection": "all original pixels",
+    "image_pixels_distributed": false
+  }
+]

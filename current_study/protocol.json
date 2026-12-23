@@ -1,0 +1,350 @@
+{
+  "seed": 20261123,
+  "blocks": 20,
+  "configs": [
+    {
+      "id": "c0_d0",
+      "layout": 0,
+      "depth": 0,
+      "chunks": [
+        8,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c0_d2",
+      "layout": 0,
+      "depth": 2,
+      "chunks": [
+        8,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c0_d4",
+      "layout": 0,
+      "depth": 4,
+      "chunks": [
+        8,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c1_d0",
+      "layout": 1,
+      "depth": 0,
+      "chunks": [
+        8,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c1_d2",
+      "layout": 1,
+      "depth": 2,
+      "chunks": [
+        8,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c1_d4",
+      "layout": 1,
+      "depth": 4,
+      "chunks": [
+        8,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c2_d0",
+      "layout": 2,
+      "depth": 0,
+      "chunks": [
+        8,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c2_d2",
+      "layout": 2,
+      "depth": 2,
+      "chunks": [
+        8,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c2_d4",
+      "layout": 2,
+      "depth": 4,
+      "chunks": [
+        8,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c3_d0",
+      "layout": 3,
+      "depth": 0,
+      "chunks": [
+        32,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c3_d2",
+      "layout": 3,
+      "depth": 2,
+      "chunks": [
+        32,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c3_d4",
+      "layout": 3,
+      "depth": 4,
+      "chunks": [
+        32,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c4_d0",
+      "layout": 4,
+      "depth": 0,
+      "chunks": [
+        32,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c4_d2",
+      "layout": 4,
+      "depth": 2,
+      "chunks": [
+        32,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c4_d4",
+      "layout": 4,
+      "depth": 4,
+      "chunks": [
+        32,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c5_d0",
+      "layout": 5,
+      "depth": 0,
+      "chunks": [
+        32,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c5_d2",
+      "layout": 5,
+      "depth": 2,
+      "chunks": [
+        32,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c5_d4",
+      "layout": 5,
+      "depth": 4,
+      "chunks": [
+        32,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c6_d0",
+      "layout": 6,
+      "depth": 0,
+      "chunks": [
+        64,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c6_d2",
+      "layout": 6,
+      "depth": 2,
+      "chunks": [
+        64,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c6_d4",
+      "layout": 6,
+      "depth": 4,
+      "chunks": [
+        64,
+        32,
+        64
+      ]
+    },
+    {
+      "id": "c7_d0",
+      "layout": 7,
+      "depth": 0,
+      "chunks": [
+        64,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c7_d2",
+      "layout": 7,
+      "depth": 2,
+      "chunks": [
+        64,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c7_d4",
+      "layout": 7,
+      "depth": 4,
+      "chunks": [
+        64,
+        64,
+        32
+      ]
+    },
+    {
+      "id": "c8_d0",
+      "layout": 8,
+      "depth": 0,
+      "chunks": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c8_d2",
+      "layout": 8,
+      "depth": 2,
+      "chunks": [
+        64,
+        64,
+        64
+      ]
+    },
+    {
+      "id": "c8_d4",
+      "layout": 8,
+      "depth": 4,
+      "chunks": [
+        64,
+        64,
+        64
+      ]
+    }
+  ],
+  "calibration_datasets": [
+    "Beef",
+    "Canola"
+  ],
+  "calibration_configurations": [
+    "c0_d0",
+    "c0_d2",
+    "c4_d0",
+    "c4_d2",
+    "c8_d0",
+    "c8_d2"
+  ],
+  "validation_datasets": [
+    "Geo"
+  ],
+  "configuration_holdout": "All remaining complete configurations; no timing-repeat split",
+  "profiles": {
+    "display": [
+      0.4,
+      0.3,
+      0.1,
+      0.15,
+      0.04,
+      0.01
+    ],
+    "spectral": [
+      0.02,
+      0.03,
+      0.1,
+      0.1,
+      0.65,
+      0.1
+    ],
+    "analysis": [
+      0.01,
+      0.01,
+      0.01,
+      0.02,
+      0.05,
+      0.9
+    ],
+    "mixed": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ]
+  },
+  "horizons": [
+    100,
+    10000
+  ],
+  "storage_budgets_logical_multiples": [
+    0.5,
+    1.5
+  ],
+  "memory_budget_bytes": 536870912,
+  "scope": "Prespecified pilot on first 64 bands and 128x256 origin subcubes; same-value reshape is geometry control, not independent sample",
+  "source_sha256": "585e7594728d78b340fb8e4745f24c58f804648428bf9dcab5f65233f6ded70e",
+  "environment": {
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "python": "3.12.13 (main, Mar 25 2026, 03:16:06) [Clang 22.1.1 ]",
+    "zarr": "3.1.6",
+    "numpy": "2.4.4",
+    "concurrency": 4,
+    "blosc_threads": 1
+  },
+  "downsampling": "zero-origin spatial stride 2, ceil sizes; bands unchanged; each lower-level spatial chunk max(8,base//2**level) clipped to level shape",
+  "cache": "immediately warmed; no decoded application cache; OS caches uncontrolled",
+  "analytical_task": "SAM radians, source pixel[:,0,0] reference, zero or nonfinite spectra -> NaN, clipped dot/norm",
+  "fixed_default": "c4_d2",
+  "geometry_only": "min nominal full-plane chunk intersections among measured-feasible candidates, then lowest depth and ID"
+}

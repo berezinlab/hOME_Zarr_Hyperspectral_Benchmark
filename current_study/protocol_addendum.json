@@ -1,0 +1,13 @@
+{
+  "purpose": "Clarify baseline and estimators before fitting or inspecting validation outcomes",
+  "fixed_default": "c4_d4, a declared study baseline, not a library default",
+  "reason": "c4_d2 belongs to calibration and cannot be the held-out candidate baseline",
+  "configuration_grid_unchanged": true,
+  "calibration_split_unchanged": true,
+  "geometry_only": "Same estimated-feasible pool as workload-aware ranking, minimize plane chunk count then depth then ID",
+  "storage_estimate": "Three raw-input chunk samples at fractions 0,0.5,1 on the chunk grid diagonal per level; maximum encoded ratio times 1.25 plus 512 bytes per chunk and 4096 per level",
+  "memory_estimate": "128 MiB plus eight times dense source bytes plus twelve nominal level-zero chunk buffers; a planning proxy, not guaranteed peak RSS",
+  "timing_design": "Twenty independently randomized operation blocks within each isolated configuration process; configuration process order randomized once. These are not globally interleaved paired blocks.",
+  "calibration": "Nonnegative least squares per operation on complete declared Beef and Canola calibration configurations only",
+  "validation": "Evaluate all remaining complete configurations. Geo withheld entirely. No independent external scene currently available. Do not claim remote-sensing generalization from Geo provenance."
+}
